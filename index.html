@@ -34,6 +34,7 @@
         <span class="toggle__bar"></span>
         <span class="toggle__bar"></span>
       </label>
+      <label for="menu-toggle" class="nav__overlay" aria-hidden="true"></label>
 
       <nav class="header__nav">
         <ul class="nav__list">
@@ -550,7 +551,11 @@
                 ABRIR EN GOOGLE MAPS
               </a>
             </div>
+          </div>
+        </div>
+      </div>
     </section>
+  </main>
 
 
     <!-- FOOTER -->
@@ -604,6 +609,26 @@
         </div>
       </div>
     </footer>
-</body>
+
+    <script>
+      // Cierra el menú móvil al elegir una sección, con Escape o al volver a escritorio.
+      const menuToggle = document.getElementById('menu-toggle');
+      const closeMenu = () => {
+        if (menuToggle) menuToggle.checked = false;
+      };
+
+      document.querySelectorAll('.nav__link').forEach((link) => {
+        link.addEventListener('click', closeMenu);
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') closeMenu();
+      });
+
+      window.addEventListener('resize', () => {
+        if (window.innerWidth > 992) closeMenu();
+      });
+    </script>
+  </body>
 
 </html>

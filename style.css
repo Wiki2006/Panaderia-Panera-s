@@ -162,8 +162,9 @@ strong {
 .header {
   position: fixed;
   inset: 0 0 auto 0;
-  background-color: rgba(var(--rgb-primary), 0.92);
-  backdrop-filter: blur(10px);
+  background-color: rgba(var(--rgb-primary), 0.94);
+  /* Sin backdrop-filter: crea un "containing block" y rompe los hijos fixed
+     (el menú móvil se dimensionaba solo al alto del header). */
   box-shadow: var(--shadow-md);
   z-index: 1000;
   padding: var(--spacing-sm) 0;
@@ -209,7 +210,8 @@ strong {
 }
 
 .header__checkbox,
-.header__toggle {
+.header__toggle,
+.nav__overlay {
   display: none;
 }
 
@@ -840,22 +842,8 @@ strong {
 
 /* 10 · RESPONSIVE */
 @media (max-width: 992px) {
-  .nosotros__container {
-    gap: var(--spacing-xl);
-  }
 
-  .footer__top {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .carrusel .producto-card {
-    flex-basis: 230px;
-  }
-}
-
-@media (max-width: 768px) {
-
-  /* Menú hamburguesa (CSS puro) */
+  /* Menú hamburguesa (CSS puro) — aplica también a tablet */
   .header__toggle {
     display: flex;
     flex-direction: column;
@@ -864,6 +852,17 @@ strong {
     height: 21px;
     z-index: 1001;
     cursor: pointer;
+  }
+
+  .header__logo {
+    position: relative;
+    z-index: 1001;
+  }
+
+  /* El <nav> no debe ocupar espacio en el flex: su <ul> es fixed.
+     Así el botón hamburguesa queda pegado al borde derecho. */
+  .header__nav {
+    display: contents;
   }
 
   .toggle__bar {
@@ -886,30 +885,85 @@ strong {
     transform: translateY(-9px) rotate(-45deg);
   }
 
+  /* Fondo oscuro que cubre la página cuando el menú está abierto.
+     Al tocar fuera del panel se cierra (es un <label> del checkbox). */
+  .nav__overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity var(--transition-normal), visibility var(--transition-normal);
+    z-index: 999;
+    cursor: pointer;
+  }
+
+  .header__checkbox:checked~.nav__overlay {
+    opacity: 1;
+    visibility: visible;
+  }
+
   .nav__list {
     position: fixed;
-    inset: 0 -100% 0 auto;
-    /* top right bottom / oculto a la derecha */
-    width: 80%;
-    max-width: 320px;
+    inset: 0 0 0 auto;
+    /* panel a la derecha, de alto completo */
+    width: min(85vw, 340px);
+    max-width: 340px;
+    padding: 5.5rem 1.25rem 2rem;
     background-color: var(--color-primary-dark);
     flex-direction: column;
     justify-content: center;
-    align-items: center;
-    gap: var(--spacing-xl);
-    transition: var(--transition-normal);
+    align-items: stretch;
+    gap: var(--spacing-xs);
+    transform: translateX(100%);
+    transition: transform var(--transition-normal);
     box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
     z-index: 1000;
+    overflow-y: auto;
+    overscroll-behavior: contain;
   }
 
   .header__checkbox:checked~.header__nav .nav__list {
-    inset-inline-end: 0;
+    transform: translateX(0);
+  }
+
+  .nav__item {
+    width: 100%;
+  }
+
+  .nav__item+.nav__item {
+    border-top: 1px solid rgba(var(--rgb-accent), 0.18);
   }
 
   .nav__link {
+    display: block;
+    width: 100%;
+    padding: var(--spacing-sm) var(--spacing-md);
     font-size: var(--font-size-lg);
+    text-align: center;
+    border-radius: var(--border-radius-md);
   }
 
+  /* Evita que el fondo se desplace con el menú abierto */
+  body:has(.header__checkbox:checked) {
+    overflow: hidden;
+  }
+
+  .nosotros__container {
+    gap: var(--spacing-xl);
+  }
+
+  .footer__top {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .carrusel .producto-card {
+    flex-basis: 230px;
+  }
+}
+
+@media (max-width: 768px) {
   .nosotros__container,
   .ubicacion__content,
   .footer__top {
