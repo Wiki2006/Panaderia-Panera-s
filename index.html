@@ -5,26 +5,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0a1628">
-  <meta name="description"
-    content="Panera's - Panadería y pastelería artesanal. Calidad y frescura en cada producto. Pan artesanal, pasteles y tortas especiales elaborados con amor y harina fresca.">
-  <meta name="keywords"
-    content="Panera's, panadería artesanal, pastelería, pan fresco, tortas personalizadas, productos artesanales">
+  <meta name="description" content="Panera's - Panadería y pastelería artesanal. Calidad y frescura en cada producto.">
   <title>Panera's | Panadería y Pastelería Artesanal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link
-    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
 </head>
 
 <body>
-  <!-- HEADER -->
+
   <header class="header">
     <div class="header__container">
-      <a href="#principal" class="header__logo" aria-label="Panera's - Inicio">
-        <img src="img/logo.jpeg" alt="Logo de Panera's" class="header__logo-img" width="48" height="48">
+      <a href="index.html" class="header__logo">
+        <img src="images/logo.jpeg" alt="Logo de Panera's" class="header__logo-img">
         <h1 class="logo__text">Panera's</h1>
       </a>
 
@@ -38,597 +33,210 @@
 
       <nav class="header__nav">
         <ul class="nav__list">
-          <li class="nav__item"><a href="#principal" class="nav__link nav__link--active">PRINCIPAL</a></li>
-          <li class="nav__item"><a href="#productos" class="nav__link">PRODUCTOS</a></li>
-          <li class="nav__item"><a href="#nosotros" class="nav__link">QUIÉNES SOMOS</a></li>
-          <li class="nav__item"><a href="#ubicacion" class="nav__link">UBICACIÓN</a></li>
+          <li class="nav__item"><a href="index.html" class="nav__link nav__link--active">INICIO</a></li>
+          <li class="nav__item"><a href="pages/productos.html" class="nav__link">PRODUCTOS</a></li>
+          <li class="nav__item"><a href="pages/servicios.html" class="nav__link">SERVICIOS</a></li>
+          <li class="nav__item"><a href="pages/acerca.html" class="nav__link">QUIÉNES SOMOS</a></li>
+          <li class="nav__item"><a href="pages/contacto.html" class="nav__link">UBICACIÓN</a></li>
+          <li class="nav__item"><a href="pages/solic-prod.html" class="nav__link">SOLICITAR PRECIOS</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <!-- CONTENIDO PRINCIPAL -->
   <main class="main">
-    <!-- HERO -->
-    <section id="principal" class="hero">
+
+    <section class="hero">
       <div class="hero__container">
-        <p class="hero__breadcrumb">NUESTROS PRODUCTOS</p>
+        <p class="hero__breadcrumb">PANADERÍA Y PASTELERÍA ARTESANAL</p>
         <h2 class="hero__title">Horneado con amor, cada día.</h2>
-        <p class="hero__description">
-          Elaboramos nuestros productos artesanalmente cada mañana para garantizar la frescura que mereces.
-        </p>
+        <p class="hero__description">Elaboramos nuestros productos artesanalmente cada mañana para garantizar la frescura que mereces.</p>
+        <div class="hero__actions">
+          <a href="pages/productos.html" class="btn btn--primary">Ver Productos</a>
+          <a href="pages/solic-prod.html" class="btn btn--outline">Hacer un Pedido</a>
+        </div>
       </div>
     </section>
 
-    <!-- PRODUCTOS -->
-    <section id="productos" class="productos">
+    <section class="seccion-carrusel">
       <div class="productos__container">
-        <header class="productos__header">
+        <div class="seccion-carrusel__header">
           <p class="productos__breadcrumb">NUESTRA VITRINA</p>
-          <h2 class="productos__title">Productos recién horneados</h2>
-          <p class="productos__subtitle">Desliza hacia la derecha para descubrir más de cada categoría.</p>
-        </header>
-
-        <!-- PANES -->
-        <div class="categoria">
-          <h3 class="categoria__title">Panes</h3>
-
-          <div class="subcategoria">
-            <h4 class="subcategoria__title">Panes Dulces</h4>
-            <div class="carrusel">
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-dulces/pan-de-frutas-01.webp" alt="Pan de frutas" class="producto-card__image"
-                    loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Pan de frutas</h5>
-                <p class="producto-card__description">Trenzado con frutas confitadas y azúcar.</p>
-              </article>
-
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-dulces/pan-de-queso-con-guayaba-01.webp" alt="Pan de queso con guayaba"
-                    class="producto-card__image" loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Pan de queso con guayaba</h5>
-                <p class="producto-card__description">Pan trenzado de queso relleno de guayaba.</p>
-              </article>
-
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-dulces/pan-de-tunja-01.webp" alt="Pan de tunja" class="producto-card__image"
-                    loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Pan de tunja</h5>
-                <p class="producto-card__description">Pan dulce tradicional, esponjoso y dorado.</p>
-              </article>
-
-
-
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-dulces/panecillos-con-azucar-01.webp" alt="Panecillos con azúcar"
-                    class="producto-card__image" loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Pan piñita</h5>
-                <p class="producto-card__description">Deliciosos panecillos unidos cubiertos de azúcar, ideales para
-                  compartir.</p>
-              </article>
-
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-dulces/pan-trenzado-glaseado-01.webp" alt="Pan de Arequipe"
-                    class="producto-card__image" loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Pan de Arequipe</h5>
-                <p class="producto-card__description">Pan trenzado con Arequipe a full.</p>
-              </article>
-            </div>
-          </div>
-
-          <div class="subcategoria">
-            <h4 class="subcategoria__title">Panes Salados</h4>
-            <div class="carrusel">
-              <article class="producto-card">
-                <div class="producto-card__badge producto-card__badge--popular">POPULAR</div>
-                <div class="producto-card__icon">
-                  <img src="img/panes-salados/pan-canilla-01.webp" alt="Pan canilla" class="producto-card__image"
-                    loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Pan canilla</h5>
-                <p class="producto-card__description">Clásicas barras crujientes recién horneadas.</p>
-              </article>
-
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-salados/pan-frances-01.webp" alt="Pan francés" class="producto-card__image"
-                    loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Pan francés</h5>
-                <p class="producto-card__description">Bollitos salados de corteza dorada.</p>
-              </article>
-
-              <article class="producto-card">
-                <div class="producto-card__badge producto-card__badge--popular">POPULAR</div>
-                <div class="producto-card__icon">
-                  <img src="img/panes-salados/pan-de-queso-01.webp" alt="Pan de queso" class="producto-card__image"
-                    loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Pan de queso</h5>
-                <p class="producto-card__description">Pan dorado relleno de queso fundido.</p>
-              </article>
-
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-salados/pan-de-pizza-01.webp" alt="Pan de pizza" class="producto-card__image"
-                    loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Pan de pizza</h5>
-                <p class="producto-card__description">Relleno de jamón, queso y orégano.</p>
-              </article>
-
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-salados/pan-salado-al-ajillo-01.webp" alt="Pan salado al ajillo"
-                    class="producto-card__image" loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Pan salado al ajillo</h5>
-                <p class="producto-card__description">pansitos con ajonjolí, orégano y ajo.</p>
-              </article>
-
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-salados/enrollados-de-jamon-y-queso-01.webp" alt="Enrollados de jamón y queso"
-                    class="producto-card__image" loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Enrollados de jamón y queso</h5>
-                <p class="producto-card__description">Rollitos de pan con jamón y queso.</p>
-              </article>
-
-
-
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-salados/pan-con-jamon-y-queso-01.webp" alt="Pan con jamón y queso"
-                    class="producto-card__image" loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Pan con jamón y queso</h5>
-                <p class="producto-card__description">Pan de sésamo relleno de jamón y queso.</p>
-              </article>
-
-
-
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-salados/pan-trenzado-con-queso-01.webp" alt="Pan trenzado con queso"
-                    class="producto-card__image" loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Quesadilla</h5>
-                <p class="producto-card__description">Pan cubierto de queso horneado.</p>
-              </article>
-
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-salados/pan-de-queso-al-horno-01.webp" alt="Pan de queso al horno"
-                    class="producto-card__image" loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Pan de la abuela</h5>
-                <p class="producto-card__description">Pan con queso gratinado.</p>
-              </article>
-
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-salados/pan-campesino-01.webp" alt="Pan campesino" class="producto-card__image"
-                    loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Pan Siciliano</h5>
-                <p class="producto-card__description">Siciliano redondo rústico con harina.</p>
-              </article>
-
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-salados/pan-tajado-01.webp" alt="Pan tajado" class="producto-card__image"
-                    loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Pan de sandwich</h5>
-                <p class="producto-card__description">Pan blanco rebanado, ideal para sándwich.</p>
-              </article>
-
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-salados/pan-con-ajonjoli-01.webp" alt="Pan con ajonjolí"
-                    class="producto-card__image" loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Pan de sandwich con ajonjolí</h5>
-                <p class="producto-card__description">Pan cubierto de semillas de sésamo.</p>
-              </article>
-
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-salados/baguettes-rusticas-01.webp" alt="Baguette rústica"
-                    class="producto-card__image" loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Pan campesino</h5>
-                <p class="producto-card__description">Campesino artesanal espolvoreado con harina.</p>
-              </article>
-
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-salados/baguettes-con-sesamo-01.webp" alt="Baguette con sésamo"
-                    class="producto-card__image" loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Canillones</h5>
-                <p class="producto-card__description">Canillones crujientes.</p>
-              </article>
-
-
-
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-salados/pastelito-de-hojaldre-01.webp" alt="Pastelito de hojaldre"
-                    class="producto-card__image" loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Pastelito de hojaldre</h5>
-                <p class="producto-card__description">Hojaldre rectangular dorado y crujiente.</p>
-              </article>
-
-              <article class="producto-card">
-                <div class="producto-card__icon">
-                  <img src="img/panes-salados/rollo-de-pan-01.webp" alt="Rollo de pan" class="producto-card__image"
-                    loading="lazy">
-                </div>
-                <h5 class="producto-card__title">Baguette</h5>
-                <p class="producto-card__description">Rollo de pan frances.</p>
-              </article>
-            </div>
-          </div>
+          <h2 class="productos__title">Especialidades recién horneadas</h2>
+          <p class="productos__subtitle">Efecto carrusel automático: se mueve solo, uno por uno sin scroll. Pasa el cursor para pausar.</p>
         </div>
 
-        <!-- TORTAS -->
-        <div class="categoria">
-          <h3 class="categoria__title">Tortas</h3>
-          <div class="carrusel">
-            <article class="producto-card">
-              <div class="producto-card__icon">
-                <img src="img/tortas/torta-marmoleada-01.webp" alt="Torta marmoleada" class="producto-card__image"
-                  loading="lazy">
-              </div>
-              <h5 class="producto-card__title">Torta marmoleada</h5>
-              <p class="producto-card__description">Bizcocho esponjoso con veteado de chocolate.</p>
-            </article>
+        <div class="carrusel-hero">
+          <div class="carrusel-hero__track">
 
-            <article class="producto-card">
-              <div class="producto-card__badge producto-card__badge--especial">ESPECIAL</div>
-              <div class="producto-card__icon">
-                <img src="img/tortas/torta-de-chocolate-01.webp" alt="Torta de chocolate" class="producto-card__image"
-                  loading="lazy">
+            <div class="carrusel-hero__slide">
+              <div class="carrusel-hero__image-wrapper">
+                <img src="images/panes-salados/pan-campesino-01.webp" alt="Pan campesino" class="carrusel-hero__image">
               </div>
-              <h5 class="producto-card__title">Torta de chocolate</h5>
-              <p class="producto-card__description">Porción húmeda cubierta de chocolate.</p>
-            </article>
-          </div>
-        </div>
+              <div class="carrusel-hero__info">
+                <span class="carrusel-hero__badge">ARTESANAL</span>
+                <h3 class="carrusel-hero__title">Pan campesino</h3>
+                <p class="carrusel-hero__desc">Hogaza redonda rústica con harina y fermentación tradicional.</p>
+                <a href="pages/productos.html#panes" class="btn btn--primary">Ver en Catálogo</a>
+              </div>
+            </div>
 
-        <!-- PASTELERÍA -->
-        <div class="categoria">
-          <h3 class="categoria__title">Pastelería</h3>
-          <div class="carrusel">
-            <article class="producto-card">
-              <div class="producto-card__badge producto-card__badge--nuevo">NUEVO</div>
-              <div class="producto-card__icon">
-                <img src="img/pasteleria/dona-con-chocolate-01.webp" alt="Dona con chocolate"
-                  class="producto-card__image" loading="lazy">
+            <div class="carrusel-hero__slide">
+              <div class="carrusel-hero__image-wrapper">
+                <img src="images/panes-dulces/pan-de-frutas-01.webp" alt="Pan de frutas" class="carrusel-hero__image">
               </div>
-              <h5 class="producto-card__title">Dona con chocolate</h5>
-              <p class="producto-card__description">Dona con cobertura de chocolate y granas.</p>
-            </article>
+              <div class="carrusel-hero__info">
+                <span class="carrusel-hero__badge">DULCE</span>
+                <h3 class="carrusel-hero__title">Pan de frutas</h3>
+                <p class="carrusel-hero__desc">Trenzado con frutas confitadas y azúcar.</p>
+                <a href="pages/productos.html#panes-dulces" class="btn btn--primary">Ver en Catálogo</a>
+              </div>
+            </div>
 
-            <article class="producto-card">
-              <div class="producto-card__icon">
-                <img src="img/pasteleria/donitas-azucaradas-01.webp" alt="Donitas azucaradas"
-                  class="producto-card__image" loading="lazy">
+            <div class="carrusel-hero__slide">
+              <div class="carrusel-hero__image-wrapper">
+                <img src="images/tortas/torta-de-chocolate-01.webp" alt="Torta de chocolate" class="carrusel-hero__image">
               </div>
-              <h5 class="producto-card__title">Donitas azucaradas</h5>
-              <p class="producto-card__description">Donitas espolvoreadas con azúcar glass.</p>
-            </article>
+              <div class="carrusel-hero__info">
+                <span class="carrusel-hero__badge">ESPECIAL</span>
+                <h3 class="carrusel-hero__title">Torta de chocolate</h3>
+                <p class="carrusel-hero__desc">Porción húmeda cubierta de chocolate.</p>
+                <a href="pages/productos.html#tortas" class="btn btn--primary">Ver en Catálogo</a>
+              </div>
+            </div>
 
-            <article class="producto-card">
-              <div class="producto-card__icon">
-                <img src="img/pasteleria/muffins-de-chocolate-01.webp" alt="Muffins de chocolate"
-                  class="producto-card__image" loading="lazy">
+            <div class="carrusel-hero__slide">
+              <div class="carrusel-hero__image-wrapper">
+                <img src="images/panes-dulces/pan-de-queso-con-guayaba-01.webp" alt="Pan de queso con guayaba" class="carrusel-hero__image">
               </div>
-              <h5 class="producto-card__title">Ponquesitos de chocolate</h5>
-              <p class="producto-card__description">Ponquesitos esponjosos con chispas de chocolate.</p>
-            </article>
+              <div class="carrusel-hero__info">
+                <span class="carrusel-hero__badge">COMBINADO</span>
+                <h3 class="carrusel-hero__title">Pan de queso con guayaba</h3>
+                <p class="carrusel-hero__desc">Pan trenzado de queso relleno de guayaba.</p>
+                <a href="pages/productos.html#panes-dulces" class="btn btn--primary">Ver en Catálogo</a>
+              </div>
+            </div>
 
-            <article class="producto-card">
-              <div class="producto-card__icon">
-                <img src="img/pasteleria/galletitas-con-granillas-01.webp" alt="Galletas con granillas"
-                  class="producto-card__image" loading="lazy">
+            <div class="carrusel-hero__slide">
+              <div class="carrusel-hero__image-wrapper">
+                <img src="images/panes-salados/pan-canilla-01.webp" alt="Pan canilla" class="carrusel-hero__image">
               </div>
-              <h5 class="producto-card__title">Galletas de pasta seca</h5>
-              <p class="producto-card__description">Bandeja de galletas con lluvia de colores.</p>
-            </article>
+              <div class="carrusel-hero__info">
+                <span class="carrusel-hero__badge">POPULAR</span>
+                <h3 class="carrusel-hero__title">Pan canilla</h3>
+                <p class="carrusel-hero__desc">Clásicas barras crujientes recién horneadas.</p>
+                <a href="pages/productos.html#panes-salados" class="btn btn--primary">Ver en Catálogo</a>
+              </div>
+            </div>
 
-            <article class="producto-card">
-              <div class="producto-card__icon">
-                <img src="img/pasteleria/galletas-surtidas-01.webp" alt="Galletas surtidas" class="producto-card__image"
-                  loading="lazy">
+            <div class="carrusel-hero__slide">
+              <div class="carrusel-hero__image-wrapper">
+                <img src="images/pasteleria/dona-con-chocolate-01.webp" alt="Dona con chocolate" class="carrusel-hero__image">
               </div>
-              <h5 class="producto-card__title">Galletones</h5>
-              <p class="producto-card__description">Deliciosas galletas horneadas, tipo polvorosas.</p>
-            </article>
+              <div class="carrusel-hero__info">
+                <span class="carrusel-hero__badge">NUEVO</span>
+                <h3 class="carrusel-hero__title">Dona con chocolate</h3>
+                <p class="carrusel-hero__desc">Dona con cobertura de chocolate y granas.</p>
+                <a href="pages/productos.html#pasteleria" class="btn btn--primary">Ver en Catálogo</a>
+              </div>
+            </div>
 
-            <article class="producto-card">
-              <div class="producto-card__icon">
-                <img src="img/pasteleria/cortaditos-01.webp" alt="Cortaditos" class="producto-card__image"
-                  loading="lazy">
+            <div class="carrusel-hero__slide" aria-hidden="true">
+              <div class="carrusel-hero__image-wrapper">
+                <img src="images/panes-salados/pan-campesino-01.webp" alt="Pan campesino" class="carrusel-hero__image">
               </div>
-              <h5 class="producto-card__title">Cortaditos</h5>
-              <p class="producto-card__description">Porciones de bizcocho con relleno.</p>
-            </article>
-
-            <article class="producto-card">
-              <div class="producto-card__icon">
-                <img src="img/pasteleria/donita-azucarada-01.webp" alt="Donita azucarada" class="producto-card__image"
-                  loading="lazy">
+              <div class="carrusel-hero__info">
+                <span class="carrusel-hero__badge">ARTESANAL</span>
+                <h3 class="carrusel-hero__title">Pan campesino</h3>
+                <p class="carrusel-hero__desc">Hogaza redonda rústica con harina y fermentación tradicional.</p>
+                <a href="pages/productos.html#panes" class="btn btn--primary" tabindex="-1">Ver en Catálogo</a>
               </div>
-              <h5 class="producto-card__title">Donita azucarada</h5>
-              <p class="producto-card__description">Donita frita cubierta con azúcar glass.</p>
-            </article>
-
-            <article class="producto-card">
-              <div class="producto-card__icon">
-                <img src="img/panes-dulces/pan-de-chocolate-01.webp" alt="Napolitano" class="producto-card__image"
-                  loading="lazy">
-              </div>
-              <h5 class="producto-card__title">Napolitano</h5>
-              <p class="producto-card__description">Delicioso pan con relleno de chocolate cubierto de chispas de
-                chocolate.</p>
-            </article>
-
-            <article class="producto-card">
-              <div class="producto-card__badge producto-card__badge--popular">POPULAR</div>
-              <div class="producto-card__icon">
-                <img src="img/panes-dulces/pan-jumbo-01.webp" alt="Pan jumbo" class="producto-card__image"
-                  loading="lazy">
-              </div>
-              <h5 class="producto-card__title">Pan jumbo</h5>
-              <p class="producto-card__description">Pan alargado relleno de crema y chocolate.</p>
-            </article>
-
-            <article class="producto-card">
-              <div class="producto-card__icon">
-                <img src="img/panes-dulces/bollo-de-crema-01.webp" alt="Pavita" class="producto-card__image"
-                  loading="lazy">
-              </div>
-              <h5 class="producto-card__title">Pavita</h5>
-              <p class="producto-card__description">Pavita relleno de crema pastelera.</p>
-            </article>
-
-            <article class="producto-card">
-              <div class="producto-card__icon">
-                <img src="img/panes-dulces/palmera-de-hojaldre-01.webp" alt="Palmera de hojaldre"
-                  class="producto-card__image" loading="lazy">
-              </div>
-              <h5 class="producto-card__title">Palmera de hojaldre</h5>
-              <p class="producto-card__description">Hojaldre en espiral cubierto con azúcar.</p>
-            </article>
-
-            <article class="producto-card">
-              <div class="producto-card__icon">
-                <img src="img/panes-dulces/hojaldre-azucarado-01.webp" alt="Hojaldre azucarado"
-                  class="producto-card__image" loading="lazy">
-              </div>
-              <h5 class="producto-card__title">Hojaldre azucarado</h5>
-              <p class="producto-card__description">Hojaldre crujiente con azúcar por encima.</p>
-            </article>
-
-            <article class="producto-card">
-              <div class="producto-card__icon">
-                <img src="img/panes-dulces/hojaldre-de-chocolate-01.webp" alt="Pie de guayaba"
-                  class="producto-card__image" loading="lazy">
-              </div>
-              <h5 class="producto-card__title">Pie de guayaba</h5>
-              <p class="producto-card__description">Delicioso pastelito relleno de guayaba</p>
-            </article>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- QUIÉNES SOMOS -->
-    <section id="nosotros" class="nosotros">
-      <div class="nosotros__container">
-        <div class="nosotros__image-wrapper">
-          <div class="nosotros__image-placeholder">
-            <img src="img/panes-salados/pan-campesino-01.webp" alt="Pan artesanal de Panera's"
-              class="nosotros__illustration">
-          </div>
-          <div class="nosotros__badge">
-            <span class="badge__text">100%<br>ARTESANAL</span>
-          </div>
+    <section class="productos">
+      <div class="productos__container">
+        <div class="seccion-carrusel__header">
+          <p class="productos__breadcrumb">EXPLORA PANERA'S</p>
+          <h2 class="productos__title">Descubre nuestras secciones</h2>
         </div>
 
-        <div class="nosotros__content">
-          <h2 class="nosotros__title">
-            Más que una panadería, <span class="nosotros__title--highlight">un lugar de encuentro</span>
-          </h2>
-          <p class="nosotros__text">
-            Desde nuestros inicios, hemos cultivado más que masa madre: cultivamos vínculos con nuestra comunidad.
-            Creemos en el amor por el pan bien hecho, en ingredientes frescos y naturales, y en respetar los tiempos de
-            fermentación que cada receta merece.
-          </p>
-          <p class="nosotros__text">
-            Cada pieza que sale de nuestro horno lleva el cuidado de manos expertas y la pasión de generaciones
-            dedicadas al arte de la panadería. Porque sabemos que el verdadero sabor se construye con tiempo, paciencia
-            y amor.
-          </p>
-          <div class="nosotros__tags">
-            <span class="tag">♦ Ingredientes frescos</span>
-            <span class="tag">♦ Recetas artesanales</span>
-            <span class="tag">♦ Horneado diario</span>
-            <span class="tag">♦ Con amor familiar</span>
-          </div>
-        </div>
-      </div>
-    </section>
+        <div class="servicios-grid">
+          <article class="servicio-card">
+            <div class="servicio-card__icon">🥖</div>
+            <h3 class="servicio-card__title">Nuestros Productos</h3>
+            <p class="servicio-card__text">Panes dulces, salados, tortas y pastelería fina elaborados cada mañana con ingredientes naturales.</p>
+            <a href="pages/productos.html" class="btn btn--primary" style="align-self: flex-start; margin-top: auto;">Ver Catálogo</a>
+          </article>
 
-    <!-- UBICACIÓN -->
-    <section id="ubicacion" class="ubicacion">
-      <div class="ubicacion__container">
-        <div class="ubicacion__header">
-          <p class="ubicacion__breadcrumb">DÓNDE ENCONTRARNOS</p>
-          <h2 class="ubicacion__title">Visítanos</h2>
-          <p class="ubicacion__subtitle">
-            Te esperamos con el pan recién salido del horno y el café listo.
-          </p>
-        </div>
+          <article class="servicio-card">
+            <div class="servicio-card__icon">🍰</div>
+            <h3 class="servicio-card__title">Nuestros Servicios</h3>
+            <p class="servicio-card__text">Panadería artesanal, tortas para eventos, pastelería y pedidos especiales al mayor y detal.</p>
+            <a href="pages/servicios.html" class="btn btn--primary" style="align-self: flex-start; margin-top: auto;">Ver Servicios</a>
+          </article>
 
-        <div class="ubicacion__content">
-          <div class="ubicacion__info">
-            <div class="info-item">
-              <div class="info-item__icon">📍</div>
-              <div class="info-item__content">
-                <h3 class="info-item__title">Dirección</h3>
-                <p class="info-item__text">
-                  Andrés Eloy Blanco, Carrera 4 con Calle 2.<br>Barquisimeto-Edo. Lara, Venezuela
-                </p>
-              </div>
-            </div>
-
-            <div class="info-item">
-              <div class="info-item__icon">🕐</div>
-              <div class="info-item__content">
-                <h3 class="info-item__title">Horario de atención</h3>
-                <p class="info-item__text">
-                  <strong>Lunes — Viernes:</strong> 7:00 am — 8:00 pm<br>
-                  <strong>Sábados y Domingos:</strong> 7:00 am — 8:00 pm
-                </p>
-              </div>
-            </div>
-
-            <div class="info-item">
-              <div class="info-item__icon">📞</div>
-              <div class="info-item__content">
-                <h3 class="info-item__title">Teléfono / WhatsApp</h3>
-                <p class="info-item__text">
-                  <a href="tel:+584228507289" class="info-item__link">+58 422-8507289</a>
-                </p>
-              </div>
-            </div>
-
-            <div class="info-item">
-              <h3 class="info-item__title">Redes sociales</h3>
-              <div class="social-links">
-                <a href="https://wa.me/+584228507289" target="_blank" rel="noopener noreferrer" class="social-link">
-                  <i class="fa-brands fa-whatsapp"></i>
-                </a>
-                <a href="https://www.instagram.com/panerasca?mdxt=NXNybGh1MTJnN3B1" target="_blank"
-                  rel="noopener noreferrer" class="social-link">
-                  <i class="fa-brands fa-instagram"></i>
-                </a>
-                <a href="https://www.tiktok.com/@panerasca?_r=1&_t=ZS-9AaTss2cBNc" target="_blank"
-                  rel="noopener noreferrer" class="social-link">
-                  <i class="fa-brands fa-tiktok"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="ubicacion__map">
-            <div class="map-container">
-              <!-- link del mapa el que se ve en la web moscas con cambiar esto por que se descuadra -->
-              <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3928.324!2d-69.3729!3d10.0632!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTDCsDAzJzQ3LjYiTiA2OcKwMjInMjIuNiJX!5e0!3m2!1ses!2sve!4v1680000000000!5m2!1ses!2sve"
-                width="100%" height="320" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade">
-              </iframe>
-
-              <!-- Boton directo a gugul map xd -->
-              <a href="https://maps.app.goo.gl/2rdwmQFeEJnkRywt5" target="_blank" rel="noopener noreferrer"
-                class="map-button">
-                ABRIR EN GOOGLE MAPS
-              </a>
-            </div>
-          </div>
+          <article class="servicio-card">
+            <div class="servicio-card__icon">📍</div>
+            <h3 class="servicio-card__title">Ubicación y Contacto</h3>
+            <p class="servicio-card__text">Visítanos en nuestra panadería con café listo y pan recién horneado. Consulta horarios y mapa.</p>
+            <a href="pages/contacto.html" class="btn btn--primary" style="align-self: flex-start; margin-top: auto;">Cómo Llegar</a>
+          </article>
         </div>
       </div>
     </section>
   </main>
 
-
-    <!-- FOOTER -->
-    <footer class="footer">
-      <div class="footer__container">
-        <div class="footer__top">
-          <div class="footer__brand">
-            <h3 class="footer__logo">Panera's</h3>
-            <p class="footer__tagline">
-              Calidad y Frescura en cada producto.<br>Panadería y Pastelería Artesanal.
-            </p>
-          </div>
-
-          <div class="footer__section">
-            <h4 class="footer__title">SECCIONES</h4>
-            <ul class="footer__links">
-              <li><a href="#principal" class="footer__link">Principal</a></li>
-              <li><a href="#productos" class="footer__link">Productos</a></li>
-              <li><a href="#nosotros" class="footer__link">Quiénes Somos</a></li>
-              <li><a href="#ubicacion" class="footer__link">Ubicación</a></li>
-            </ul>
-          </div>
-
-          <div class="footer__section">
-            <h4 class="footer__title">PRODUCTOS</h4>
-            <ul class="footer__links">
-              <li><a href="#productos" class="footer__link">Panes</a></li>
-              <li><a href="#productos" class="footer__link">Tortas</a></li>
-              <li><a href="#productos" class="footer__link">Pastelería</a></li>
-              <li><a href="#productos" class="footer__link">Pedidos</a></li>
-            </ul>
-          </div>
-
-          <div class="footer__section">
-            <h4 class="footer__title">CONTACTO</h4>
-            <ul class="footer__links">
-              <li><a href="https://wa.me/+584228507289" class="footer__link">WhatsApp</a></li>
-              <li><a href="https://www.instagram.com/panerasca?mdxt=NXNybGh1MTJnN3B1" class="footer__link">Instagram</a>
-              </li>
-              <li><a href="https://www.tiktok.com/@panerasca?_r=1&_t=ZS-9AaTss2cBNc" class="footer__link">Tiktok</a>
-              </li>
-            </ul>
-          </div>
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <h3 class="footer__logo">Panera's</h3>
+          <p class="footer__tagline">Calidad y Frescura en cada producto.<br>Panadería y Pastelería Artesanal.</p>
         </div>
 
-        <div class="footer__divider"></div>
+        <div class="footer__section">
+          <h4 class="footer__title">PÁGINAS</h4>
+          <ul class="footer__links">
+            <li><a href="index.html" class="footer__link">Inicio</a></li>
+            <li><a href="pages/productos.html" class="footer__link">Productos</a></li>
+            <li><a href="pages/servicios.html" class="footer__link">Servicios</a></li>
+            <li><a href="pages/acerca.html" class="footer__link">Quiénes Somos</a></li>
+            <li><a href="pages/contacto.html" class="footer__link">Ubicación</a></li>
+            <li><a href="pages/solic-prod.html" class="footer__link">Solicitud de Pedidos</a></li>
+          </ul>
+        </div>
 
-        <div class="footer__bottom">
-          <p class="footer__copyright">&copy; 2026` Panera's. Todos los derechos reservados.</p>
-          <p class="footer__credit">Hecho con <span class="footer__heart">♥</span> y harina fresca.</p>
+        <div class="footer__section">
+          <h4 class="footer__title">PRODUCTOS</h4>
+          <ul class="footer__links">
+            <li><a href="pages/productos.html#panes" class="footer__link">Panes</a></li>
+            <li><a href="pages/productos.html#tortas" class="footer__link">Tortas</a></li>
+            <li><a href="pages/productos.html#pasteleria" class="footer__link">Pastelería</a></li>
+            <li><a href="pages/solic-prod.html" class="footer__link">Pedidos Especiales</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__section">
+          <h4 class="footer__title">DOCUMENTACIÓN</h4>
+          <ul class="footer__links">
+            <li><a href="https://wa.me/+584228507289" class="footer__link">WhatsApp</a></li>
+            <li><a href="https://www.instagram.com/panerasca" class="footer__link">Instagram</a></li>
+          </ul>
         </div>
       </div>
-    </footer>
 
-    <script>
-      // Cierra el menú móvil al elegir una sección, con Escape o al volver a escritorio.
-      const menuToggle = document.getElementById('menu-toggle');
-      const closeMenu = () => {
-        if (menuToggle) menuToggle.checked = false;
-      };
+      <div class="footer__divider"></div>
 
-      document.querySelectorAll('.nav__link').forEach((link) => {
-        link.addEventListener('click', closeMenu);
-      });
-
-      document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape') closeMenu();
-      });
-
-      window.addEventListener('resize', () => {
-        if (window.innerWidth > 992) closeMenu();
-      });
-    </script>
-  </body>
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2025 Panera's. Todos los derechos reservados.</p>
+        <p class="footer__credit">Hecho con <span class="footer__heart">♥</span> y harina fresca.</p>
+      </div>
+    </div>
+  </footer>
+</body>
 
 </html>
