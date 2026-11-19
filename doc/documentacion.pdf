@@ -1,61 +1,169 @@
 %PDF-1.4
 1 0 obj
-<<
-  /Type /Catalog
-  /Pages 2 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-  /Type /Pages
-  /Kids [3 0 R]
-  /Count 1
->>
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
 endobj
 3 0 obj
-<<
-  /Type /Page
-  /Parent 2 0 R
-  /MediaBox [0 0 612 792]
-  /Contents 4 0 R
-  /Resources <<
-    /Font <<
-      /F1 <<
-        /Type /Font
-        /Subtype /Type1
-        /BaseFont /Helvetica
-      >>
-    >>
-  >>
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<<
-  /Length 124
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 5089 >>
 stream
-BT
-/F1 24 Tf
-100 700 Td
-(Panera's - Panaderia y Pasteleria Artesanal) Tj
-/F1 14 Tf
-0 -40 Td
-(Documentacion y Manual de Usuario del Proyecto) Tj
-ET
+BT /F2 16 Tf 54 730 Td 0 0 0 rg (DOCUMENTACION TECNICA DEL SISTEMA) Tj ET
+0.8 0.6 0.3 RG 1.5 w 54 722 m 558 722 l S
+BT /F1 10 Tf 54 702 Td 0.1 0.2 0.4 rg (UNIVERSIDAD POLITECNICA TERRITORIAL DE LARA ANDRES ELOY BLANCO \(UPTAEB\)) Tj ET
+BT /F1 9.5 Tf 54 684 Td 0.3 0.3 0.3 rg (Programa Nacional de Formacion en Informatica \(PNF\) - Trayecto I) Tj ET
+BT /F1 9 Tf 54 666.5 Td 0.4 0.4 0.4 rg (Proyecto Socio-Tecnologico / Desarrollo Web Basico) Tj ET
+BT /F1 9 Tf 54 649.5 Td 0.4 0.4 0.4 rg (Proyecto: Portal Web Comercial para la Panaderia y Pasteleria Panera's C.A.) Tj ET
+BT /F1 9 Tf 54 632.5 Td 0.4 0.4 0.4 rg (Ubicacion: Barquisimeto, Estado Lara | Fecha: Noviembre 2026) Tj ET
+0.96 0.96 0.98 rg 54 511.5 504 114 re f
+0.8 0.6 0.3 RG 1 w 54 511.5 504 114 re S
+BT /F1 9 Tf 64 615.5 Td 0.1 0.1 0.1 rg (DATOS GENERALES DEL PROYECTO ACADEMICO) Tj ET
+BT /F1 9 Tf 64 602.5 Td 0.1 0.1 0.1 rg (Institucion: UPTAEB Barquisimeto) Tj ET
+BT /F1 9 Tf 64 589.5 Td 0.1 0.1 0.1 rg (Carrera: Ingenieria en Informatica \(Trayecto I\)) Tj ET
+BT /F1 9 Tf 64 576.5 Td 0.1 0.1 0.1 rg (Autor: Estudiante de Trayecto 1) Tj ET
+BT /F1 9 Tf 64 563.5 Td 0.1 0.1 0.1 rg (Tipo de Sistema: Sitio Web Informativo y Catalogo Digital) Tj ET
+BT /F1 9 Tf 64 550.5 Td 0.1 0.1 0.1 rg (Tecnologias: HTML5 Semantico, CSS3 Modular, Sin dependencias JavaScript) Tj ET
+BT /F1 9 Tf 64 537.5 Td 0.1 0.1 0.1 rg (Servidor Local de Pruebas: WAMP Server 64-bit \(Apache 2.4 / PHP 8.x\)) Tj ET
+BT /F2 12 Tf 54 493.5 Td 0.1 0.15 0.25 rg (1. Introduccion y Descripcion de la Necesidad) Tj ET
+BT /F1 9.5 Tf 54 477.5 Td 0.15 0.15 0.15 rg (En el marco de la formacion del Trayecto I en la UPTAEB, se nos solicito el desarrollo de una) Tj ET
+BT /F1 9.5 Tf 54 464 Td 0.15 0.15 0.15 rg (solucion web para una unidad de produccion o comercio local. Para este proyecto seleccionamos a) Tj ET
+BT /F1 9.5 Tf 54 450.5 Td 0.15 0.15 0.15 rg (Panera's C.A., una panaderia y pasteleria artesanal ubicada en Barquisimeto, estado Lara.) Tj ET
+BT /F1 9.5 Tf 54 433 Td 0.15 0.15 0.15 rg (La panaderia contaba unicamente con atencion presencial y difusion informal, lo que limitaba) Tj ET
+BT /F1 9.5 Tf 54 419.5 Td 0.15 0.15 0.15 rg (que los clientes pudieran conocer con anticipacion la variedad de panes salados, panes dulces,) Tj ET
+BT /F1 9.5 Tf 54 406 Td 0.15 0.15 0.15 rg (tortas y productos de pasteleria horneados diariamente. Por esta razon, se planteo la creacion) Tj ET
+BT /F1 9.5 Tf 54 392.5 Td 0.15 0.15 0.15 rg (de un sitio web informativo y catalogo digital para fortalecer su presencia en la comunidad.) Tj ET
+BT /F2 12 Tf 54 369 Td 0.1 0.15 0.25 rg (2. Objetivos del Sistema) Tj ET
+BT /F2 10.5 Tf 54 349 Td 0.2 0.3 0.4 rg (2.1 Objetivo General) Tj ET
+BT /F1 9.5 Tf 54 335 Td 0.15 0.15 0.15 rg (Disenar y construir un portal web responsivo y amigable para la Panaderia Panera's C.A.,) Tj ET
+BT /F1 9.5 Tf 54 321.5 Td 0.15 0.15 0.15 rg (permitiendo la consulta de sus productos, especialidades y canales de atencion mediante) Tj ET
+BT /F1 9.5 Tf 54 308 Td 0.15 0.15 0.15 rg (tecnologias web abiertas.) Tj ET
+BT /F2 10.5 Tf 54 286.5 Td 0.2 0.3 0.4 rg (2.2 Objetivos Especificos) Tj ET
+BT /F1 9 Tf 54 272.5 Td 0.2 0.2 0.2 rg (• Estructuracion Semantica: Organizar la informacion en 5 paginas HTML claras y faciles de) Tj ET
+BT /F1 9 Tf 54 259.5 Td 0.2 0.2 0.2 rg (navegar \(Inicio, Productos, Servicios, Quienes Somos y Contacto\).) Tj ET
+BT /F1 9 Tf 54 242.5 Td 0.2 0.2 0.2 rg (• Exhibicion Dinamica: Implementar carruseles visuales de desplazamiento automatico para) Tj ET
+BT /F1 9 Tf 54 229.5 Td 0.2 0.2 0.2 rg (mostrar los 41 productos clasificados sin utilizar librerias externas ni JavaScript.) Tj ET
+BT /F1 9 Tf 54 212.5 Td 0.2 0.2 0.2 rg (• Modularizacion CSS: Separar los estilos en hojas dedicadas \(base, componentes y responsive\)) Tj ET
+BT /F1 9 Tf 54 199.5 Td 0.2 0.2 0.2 rg (para mantener el codigo limpio, ordenado y mantenible.) Tj ET
+BT /F1 9 Tf 54 182.5 Td 0.2 0.2 0.2 rg (• Diseño Adaptable \(Responsive\): Garantizar que el sitio se visualice correctamente tanto en) Tj ET
+BT /F1 9 Tf 54 169.5 Td 0.2 0.2 0.2 rg (pantallas de computadoras como en telefonos celulares.) Tj ET
+BT /F2 12 Tf 54 146.5 Td 0.1 0.15 0.25 rg (3. Alcance y Limitaciones) Tj ET
+BT /F1 9.5 Tf 54 130.5 Td 0.15 0.15 0.15 rg (Como estudiantes que nos encontramos iniciando la carrera en el Trayecto I, el contenido) Tj ET
+BT /F1 9.5 Tf 54 117 Td 0.15 0.15 0.15 rg (curricular evaluado corresponde a los fundamentos de programacion web del lado del cliente:) Tj ET
+BT /F1 9 Tf 54 99.5 Td 0.2 0.2 0.2 rg (• Alcance alcanzado: Creacion completa de la interfaz de usuario, maquetacion con Flexbox y) Tj ET
+BT /F1 9 Tf 54 86.5 Td 0.2 0.2 0.2 rg (CSS Grid, estandarizacion de colores, carruseles continuos y menu desplegable para movil.) Tj ET
+BT /F1 9 Tf 54 69.5 Td 0.2 0.2 0.2 rg (• Limitaciones reconocidas: No se incluye programacion en JavaScript ni conexion a base de) Tj ET
+0.85 0.85 0.85 RG 0.5 w 54 42 m 558 42 l S
+BT /F1 8 Tf 498 32 Td 0.5 0.5 0.5 rg (Pagina 1 de 3) Tj ET
+BT /F1 8 Tf 54 32 Td 0.5 0.5 0.5 rg (UPTAEB - Trayecto I - Panera's C.A.) Tj ET
+
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 8 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+8 0 obj
+<< /Length 5273 >>
+stream
+BT /F1 8 Tf 54 750 Td 0.5 0.5 0.5 rg (DOCUMENTACION TECNICA - PANERA'S C.A. \(UPTAEB\)) Tj ET
+0.85 0.85 0.85 RG 0.5 w 54 744 m 558 744 l S
+BT /F1 9 Tf 54 730 Td 0.2 0.2 0.2 rg (datos relacional \(MySQL\). El formulario de contacto es funcional a nivel de interfaz grafica y) Tj ET
+BT /F1 9 Tf 54 717 Td 0.2 0.2 0.2 rg (validacion nativa de campos, pero los envios directos se canalizan a traves de los enlaces) Tj ET
+BT /F1 9 Tf 54 704 Td 0.2 0.2 0.2 rg (oficiales de WhatsApp e Instagram del establecimiento.) Tj ET
+BT /F2 12 Tf 54 681 Td 0.1 0.15 0.25 rg (4. Estructura de Carpetas y Modulos) Tj ET
+BT /F1 9.5 Tf 54 665 Td 0.15 0.15 0.15 rg (La estructura del proyecto fue organizada bajo las buenas practicas aprendidas en clase para) Tj ET
+BT /F1 9.5 Tf 54 651.5 Td 0.15 0.15 0.15 rg (proyectos estaticos:) Tj ET
+BT /F1 9 Tf 54 634 Td 0.2 0.2 0.2 rg (• index.html: Pagina principal de bienvenida con presentacion, carrusel hero de) Tj ET
+BT /F1 9 Tf 54 621 Td 0.2 0.2 0.2 rg (especialidades y accesos rapidos.) Tj ET
+BT /F1 9 Tf 54 604 Td 0.2 0.2 0.2 rg (• pages/productos.html: Vitrina completa con 4 carruseles organizados: Panes Dulces \(6\),) Tj ET
+BT /F1 9 Tf 54 591 Td 0.2 0.2 0.2 rg (Panes Salados \(19\), Tortas \(2\) y Pasteleria \(14\). Total: 41 productos con nombre original, foto) Tj ET
+BT /F1 9 Tf 54 578 Td 0.2 0.2 0.2 rg (y descripcion.) Tj ET
+BT /F1 9 Tf 54 561 Td 0.2 0.2 0.2 rg (• pages/servicios.html: Detalle de los servicios de panaderia al mayor, reposteria y pedidos) Tj ET
+BT /F1 9 Tf 54 548 Td 0.2 0.2 0.2 rg (personalizados.) Tj ET
+BT /F1 9 Tf 54 531 Td 0.2 0.2 0.2 rg (• pages/acerca.html: Resena institucional, valores, pilares de calidad y proceso artesanal.) Tj ET
+BT /F1 9 Tf 54 514 Td 0.2 0.2 0.2 rg (• pages/contacto.html: Informacion de localizacion, mapa, horarios, enlaces directos a) Tj ET
+BT /F1 9 Tf 54 501 Td 0.2 0.2 0.2 rg (WhatsApp \(+58 422-8507289\), Instagram \(@panerasca\) y formulario de mensaje.) Tj ET
+BT /F1 9 Tf 54 484 Td 0.2 0.2 0.2 rg (• css/styles.css: Estilos base, variables de color corporativas, reset, tipografia,) Tj ET
+BT /F1 9 Tf 54 471 Td 0.2 0.2 0.2 rg (navegacion, botones y encabezados.) Tj ET
+BT /F1 9 Tf 54 454 Td 0.2 0.2 0.2 rg (• css/componentes.css: Estilos de tarjetas, carruseles animados, grids de servicios,) Tj ET
+BT /F1 9 Tf 54 441 Td 0.2 0.2 0.2 rg (contenedor de formulario y pie de pagina.) Tj ET
+BT /F1 9 Tf 54 424 Td 0.2 0.2 0.2 rg (• css/responsive.css: Media queries dedicadas para adaptar el diseno a pantallas medianas) Tj ET
+BT /F1 9 Tf 54 411 Td 0.2 0.2 0.2 rg (\(992px\), tablets \(768px\) y moviles \(480px\).) Tj ET
+BT /F2 12 Tf 54 388 Td 0.1 0.15 0.25 rg (5. Soluciones Tecnicas Implementadas) Tj ET
+BT /F2 10.5 Tf 54 368 Td 0.2 0.3 0.4 rg (5.1 Carruseles Continuos sin JavaScript) Tj ET
+BT /F1 9.5 Tf 54 354 Td 0.15 0.15 0.15 rg (Para cumplir con la solicitud de no emplear JavaScript y mantener las imagenes en movimiento) Tj ET
+BT /F1 9.5 Tf 54 340.5 Td 0.15 0.15 0.15 rg (continuo sin saltos bruscos, se configuro un contenedor con overflow oculto y una pista) Tj ET
+BT /F1 9.5 Tf 54 327 Td 0.15 0.15 0.15 rg (flexible \(carrusel-track\) animada mediante keyframes de CSS3 \(carruselGlide\).) Tj ET
+BT /F1 9.5 Tf 54 309.5 Td 0.15 0.15 0.15 rg (Para resolver el problema de velocidades desiguales, se calculo una duracion proporcional al) Tj ET
+BT /F1 9.5 Tf 54 296 Td 0.15 0.15 0.15 rg (numero de articulos de cada categoria \(Panes Dulces: 15s, Panes Salados: 48s, Tortas: 5s,) Tj ET
+BT /F1 9.5 Tf 54 282.5 Td 0.15 0.15 0.15 rg (Pasteleria: 35s\), logrando una velocidad uniforme y sincronizada. Ademas, al posar el cursor) Tj ET
+BT /F1 9.5 Tf 54 269 Td 0.15 0.15 0.15 rg (sobre cualquier tarjeta, la animacion se pausa automaticamente.) Tj ET
+BT /F2 10.5 Tf 54 247.5 Td 0.2 0.3 0.4 rg (5.2 Menu de Navegacion Movil con 'Checkbox Hack') Tj ET
+BT /F1 9.5 Tf 54 233.5 Td 0.15 0.15 0.15 rg (En dispositivos moviles se implemento el patron accesible del Checkbox Hack: un input de tipo) Tj ET
+BT /F1 9.5 Tf 54 220 Td 0.15 0.15 0.15 rg (checkbox oculto vinculado a un label con icono de tres barras \(hamburguesa\). Al pulsar el) Tj ET
+BT /F1 9.5 Tf 54 206.5 Td 0.15 0.15 0.15 rg (boton, el estado :checked activa la visibilidad del menu lateral y un overlay oscuro,) Tj ET
+BT /F1 9.5 Tf 54 193 Td 0.15 0.15 0.15 rg (ofreciendo navegacion comoda sin scripts.) Tj ET
+BT /F2 10.5 Tf 54 171.5 Td 0.2 0.3 0.4 rg (5.3 Paleta de Colores y Tipografia) Tj ET
+BT /F1 9.5 Tf 54 157.5 Td 0.15 0.15 0.15 rg (Se definieron variables CSS para mantener consistencia institucional:) Tj ET
+BT /F1 9 Tf 54 140 Td 0.2 0.2 0.2 rg (• --color-fondo \(#0c111d\): Tono azul noche profundo para resaltar las fotos de los panes.) Tj ET
+BT /F1 9 Tf 54 123 Td 0.2 0.2 0.2 rg (• --color-tarjeta \(#131b2e\): Superficie contrastante para las fichas de productos y) Tj ET
+BT /F1 9 Tf 54 110 Td 0.2 0.2 0.2 rg (servicios.) Tj ET
+BT /F1 9 Tf 54 93 Td 0.2 0.2 0.2 rg (• --color-dorado \(#cf9f67\): Color acento calido que evoca el dorado y la corteza del pan) Tj ET
+BT /F1 9 Tf 54 80 Td 0.2 0.2 0.2 rg (recien horneado.) Tj ET
+0.85 0.85 0.85 RG 0.5 w 54 42 m 558 42 l S
+BT /F1 8 Tf 498 32 Td 0.5 0.5 0.5 rg (Pagina 2 de 3) Tj ET
+BT /F1 8 Tf 54 32 Td 0.5 0.5 0.5 rg (UPTAEB - Trayecto I - Panera's C.A.) Tj ET
+
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1595 >>
+stream
+BT /F1 8 Tf 54 750 Td 0.5 0.5 0.5 rg (DOCUMENTACION TECNICA - PANERA'S C.A. \(UPTAEB\)) Tj ET
+0.85 0.85 0.85 RG 0.5 w 54 744 m 558 744 l S
+BT /F1 9 Tf 54 730 Td 0.2 0.2 0.2 rg (• --fuente-titulo: Playfair Display, que transmite tradicion artesanal y elegancia.) Tj ET
+BT /F1 9 Tf 54 713 Td 0.2 0.2 0.2 rg (• --fuente: Poppins, fuente sans-serif moderna, nitida y facil de leer en pantallas.) Tj ET
+BT /F2 12 Tf 54 690 Td 0.1 0.15 0.25 rg (6. Conclusiones y Trabajo Futuro) Tj ET
+BT /F1 9.5 Tf 54 674 Td 0.15 0.15 0.15 rg (El desarrollo de este proyecto permitio afianzar las competencias del Trayecto I en maquetacion) Tj ET
+BT /F1 9.5 Tf 54 660.5 Td 0.15 0.15 0.15 rg (web profesional, organizacion de codigo limpio y resolucion de disenos responsivos sin) Tj ET
+BT /F1 9.5 Tf 54 647 Td 0.15 0.15 0.15 rg (sobrecargar el navegador.) Tj ET
+BT /F1 9.5 Tf 54 629.5 Td 0.15 0.15 0.15 rg (Como recomendaciones para los siguientes trayectos academicos \(Trayecto II y III\), se propone:) Tj ET
+BT /F1 9 Tf 54 612 Td 0.2 0.2 0.2 rg (• Fase 2: Incorporar lenguaje PHP para procesar el formulario de contacto y almacenar pedidos) Tj ET
+BT /F1 9 Tf 54 599 Td 0.2 0.2 0.2 rg (en base de datos MySQL.) Tj ET
+BT /F1 9 Tf 54 582 Td 0.2 0.2 0.2 rg (• Fase 3: Desarrollar un modulo de inventario y carrito de compras con panel de) Tj ET
+BT /F1 9 Tf 54 569 Td 0.2 0.2 0.2 rg (administracion para el dueno de la panaderia.) Tj ET
+0.85 0.85 0.85 RG 0.5 w 54 42 m 558 42 l S
+BT /F1 8 Tf 498 32 Td 0.5 0.5 0.5 rg (Pagina 3 de 3) Tj ET
+BT /F1 8 Tf 54 32 Td 0.5 0.5 0.5 rg (UPTAEB - Trayecto I - Panera's C.A.) Tj ET
+
 endstream
 endobj
 xref
-0 5
+0 11
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000115 00000 n 
-0000000305 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000462 00000 n 
+0000005603 00000 n 
+0000005739 00000 n 
+0000011064 00000 n 
+0000011201 00000 n 
 trailer
-<<
-  /Size 5
-  /Root 1 0 R
->>
+<< /Size 11 /Root 1 0 R >>
 startxref
-480
+12849
 %%EOF

@@ -1,0 +1,353 @@
+/* Panera's - Componentes */
+
+/* Carrusel principal del index */
+.seccion-carrusel__header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.carrusel-hero {
+  max-width: 800px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid var(--color-borde);
+  background-color: var(--color-tarjeta);
+}
+
+.carrusel-hero__track {
+  display: flex;
+  width: 700%;
+  animation: heroSlide 24s ease infinite;
+}
+
+.carrusel-hero__slide {
+  width: 14.2857%;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.carrusel-hero__image {
+  max-height: 180px;
+  margin: auto;
+  object-fit: contain;
+}
+
+@keyframes heroSlide {
+  0%,  14% { transform: translateX(0); }
+  17%, 31% { transform: translateX(-14.3%); }
+  34%, 48% { transform: translateX(-28.6%); }
+  51%, 65% { transform: translateX(-42.9%); }
+  68%, 82% { transform: translateX(-57.1%); }
+  85%, 98% { transform: translateX(-71.4%); }
+  100%     { transform: translateX(-85.7%); }
+}
+
+/* Carrusel de productos */
+.categoria {
+  margin-bottom: 2.5rem;
+}
+
+.categoria__title {
+  padding-left: 0.75rem;
+  border-left: 3px solid var(--color-dorado);
+  margin-bottom: 1.25rem;
+}
+
+.subcategoria__title {
+  font-weight: 600;
+  color: var(--color-dorado);
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.carrusel-contenedor {
+  width: 100%;
+  overflow: hidden;
+  padding: 0.5rem 0;
+}
+
+.carrusel-track {
+  display: flex;
+  gap: 1.25rem;
+  width: max-content;
+  animation: carruselGlide 20s linear infinite alternate;
+}
+
+.carrusel-hero__track:hover,
+.carrusel-track:hover {
+  animation-play-state: paused;
+}
+
+/* Cada carrusel tiene su propia duracion segun cuantos productos tiene,
+   asi todos se mueven a la misma velocidad visual */
+#panes-dulces .carrusel-track {
+  animation-duration: 15s;
+}
+
+#panes-salados .carrusel-track {
+  animation-duration: 48s;
+}
+
+#tortas .carrusel-track {
+  animation-duration: 5s;
+}
+
+#pasteleria .carrusel-track {
+  animation-duration: 35s;
+}
+
+@keyframes carruselGlide {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-55%); }
+}
+
+/* Tarjetas de producto */
+.producto-card {
+  position: relative;
+  flex: 0 0 230px;
+  background-color: var(--color-tarjeta);
+  border: 1px solid var(--color-borde);
+  border-radius: 10px;
+  padding: 1.25rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: all 0.25s ease;
+}
+
+.producto-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-dorado);
+}
+
+.producto-card img {
+  height: 120px;
+  object-fit: contain;
+  margin-bottom: 0.6rem;
+}
+
+.producto-card h5 {
+  font-size: 0.95rem;
+  margin-bottom: 2px;
+}
+
+.producto-card p {
+  font-size: 0.8rem;
+  line-height: 1.35;
+}
+
+/* Grid de servicios y pilares */
+.servicios-grid,
+.pilares-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.servicio-card,
+.pilar-card,
+.nosotros__image-placeholder,
+.map-container {
+  background-color: var(--color-tarjeta);
+  border: 1px solid var(--color-borde);
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+
+.servicio-card,
+.pilar-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: all 0.25s ease;
+}
+
+.servicio-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-dorado);
+}
+
+.servicio-card__icon,
+.pilar-card__icon {
+  font-size: 1.8rem;
+}
+
+/* Seccion nosotros y ubicacion */
+.nosotros__container,
+.ubicacion__content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.nosotros__illustration {
+  max-height: 280px;
+  margin: 0 auto;
+}
+
+/* Informacion de contacto */
+.info-item {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.info-item__icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  background-color: rgba(207, 159, 103, 0.12);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.social-links {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.social-link {
+  background-color: var(--color-tarjeta);
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  border: 1px solid var(--color-borde);
+}
+
+.social-link:hover {
+  background-color: var(--color-dorado);
+  color: var(--color-fondo);
+}
+
+.map-button {
+  display: block;
+  text-align: center;
+  font-weight: 600;
+  padding: 9px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+  background-color: var(--color-dorado);
+  color: var(--color-fondo);
+}
+
+/* Formulario de contacto */
+.form-card {
+  background-color: var(--color-tarjeta);
+  border: 1px solid var(--color-borde);
+  border-radius: 10px;
+  padding: 2rem;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.form-submit-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.form-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-texto);
+}
+
+.form-card input,
+.form-card select,
+.form-card textarea {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 6px;
+  background-color: var(--color-oscuro);
+  border: 1px solid var(--color-borde);
+  color: var(--color-texto);
+  font-family: var(--fuente);
+  font-size: 0.85rem;
+}
+
+.form-card input:focus,
+.form-card select:focus,
+.form-card textarea:focus {
+  border-color: var(--color-dorado);
+  outline: none;
+}
+
+.form-textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+/* Pie de pagina */
+.footer {
+  background-color: var(--color-oscuro);
+  padding: 3rem 0 1.5rem;
+  border-top: 1px solid var(--color-borde);
+}
+
+.footer__top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.footer__title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 1rem;
+  color: var(--color-texto);
+}
+
+.footer__links {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.8rem;
+}
+
+.footer__links a:hover {
+  color: var(--color-dorado);
+}
+
+.footer__divider {
+  height: 1px;
+  background-color: var(--color-borde);
+  margin-bottom: 1rem;
+}
+
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+}
+
+.footer__heart {
+  color: #e05d5d;
+}

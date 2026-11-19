@@ -1,61 +1,139 @@
 %PDF-1.4
 1 0 obj
-<<
-  /Type /Catalog
-  /Pages 2 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-  /Type /Pages
-  /Kids [3 0 R]
-  /Count 1
->>
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
 endobj
 3 0 obj
-<<
-  /Type /Page
-  /Parent 2 0 R
-  /MediaBox [0 0 612 792]
-  /Contents 4 0 R
-  /Resources <<
-    /Font <<
-      /F1 <<
-        /Type /Font
-        /Subtype /Type1
-        /BaseFont /Helvetica
-      >>
-    >>
-  >>
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<<
-  /Length 124
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 4605 >>
 stream
-BT
-/F1 24 Tf
-100 700 Td
-(Panera's - Panaderia y Pasteleria Artesanal) Tj
-/F1 14 Tf
-0 -40 Td
-(Documentacion y Manual de Usuario del Proyecto) Tj
-ET
+BT /F2 16 Tf 54 730 Td 0 0 0 rg (MANUAL DE USUARIO Y GUIA DE NAVEGACION) Tj ET
+0.8 0.6 0.3 RG 1.5 w 54 722 m 558 722 l S
+BT /F1 10 Tf 54 702 Td 0.1 0.2 0.4 rg (PANADERIA Y PASTELERIA ARTESANAL PANERA'S C.A.) Tj ET
+BT /F1 9.5 Tf 54 684 Td 0.3 0.3 0.3 rg (Guia practica para clientes, visitantes y personal del negocio) Tj ET
+BT /F1 9 Tf 54 666.5 Td 0.4 0.4 0.4 rg (Elaborado por: Estudiante de Informatica - Trayecto I \(UPTAEB\)) Tj ET
+BT /F1 9 Tf 54 649.5 Td 0.4 0.4 0.4 rg (Barquisimeto, Estado Lara | Version: 1.0 \(Noviembre 2026\)) Tj ET
+0.96 0.96 0.98 rg 54 556.5 504 86 re f
+0.8 0.6 0.3 RG 1 w 54 556.5 504 86 re S
+BT /F1 9 Tf 64 632.5 Td 0.1 0.1 0.1 rg (RESUMEN RAPIDO DEL MANUAL) Tj ET
+BT /F1 9 Tf 64 619.5 Td 0.1 0.1 0.1 rg (Finalidad: Ensenar paso a paso como usar y navegar la pagina web de Panera's.) Tj ET
+BT /F1 9 Tf 64 606.5 Td 0.1 0.1 0.1 rg (Destinatarios: Clientes que desean conocer los productos, horarios y formas de pedido.) Tj ET
+BT /F1 9 Tf 64 593.5 Td 0.1 0.1 0.1 rg (Compatibilidad: Funciona en celulares \(Android / iPhone\), tablets y computadoras.) Tj ET
+BT /F1 9 Tf 64 580.5 Td 0.1 0.1 0.1 rg (Requisitos: Navegador web actualizado \(Google Chrome, Microsoft Edge, Mozilla Firefox o Safari\).) Tj ET
+BT /F2 12 Tf 54 538.5 Td 0.1 0.15 0.25 rg (1. Introduccion al Sitio Web) Tj ET
+BT /F1 9.5 Tf 54 522.5 Td 0.15 0.15 0.15 rg (Bienvenido a la guia de usuario de la pagina web de Panera's. Este sitio fue creado para que) Tj ET
+BT /F1 9.5 Tf 54 509 Td 0.15 0.15 0.15 rg (puedas conocer desde la comodidad de tu casa o telefono movil toda la variedad de panes) Tj ET
+BT /F1 9.5 Tf 54 495.5 Td 0.15 0.15 0.15 rg (salados, panes dulces, tortas para celebraciones y pasteleria fina que se elaboran cada manana) Tj ET
+BT /F1 9.5 Tf 54 482 Td 0.15 0.15 0.15 rg (de manera artesanal.) Tj ET
+BT /F2 12 Tf 54 458.5 Td 0.1 0.15 0.25 rg (2. Como Ingresar a la Pagina) Tj ET
+BT /F2 10.5 Tf 54 438.5 Td 0.2 0.3 0.4 rg (2.1 Desde el Servidor Local \(Demostracion Universitaria / Local\)) Tj ET
+BT /F1 9.5 Tf 54 424.5 Td 0.15 0.15 0.15 rg (Si estas ejecutando el proyecto en una computadora de practica con WAMP Server activo:) Tj ET
+BT /F1 9 Tf 54 407 Td 0.2 0.2 0.2 rg (• Paso 1: Verifica que el icono de WAMP en la barra de tareas de Windows este en color verde.) Tj ET
+BT /F1 9 Tf 54 390 Td 0.2 0.2 0.2 rg (• Paso 2: Abre tu navegador web favorito \(Chrome, Edge o Firefox\).) Tj ET
+BT /F1 9 Tf 54 373 Td 0.2 0.2 0.2 rg (• Paso 3: Escribe en la barra de direcciones:) Tj ET
+BT /F1 9 Tf 54 360 Td 0.2 0.2 0.2 rg (http://localhost/Panera-s-Project-main/Proyecto%20Panera/) Tj ET
+BT /F1 9 Tf 54 343 Td 0.2 0.2 0.2 rg (• Paso 4: Presiona la tecla Enter y se cargara de inmediato la pagina principal.) Tj ET
+BT /F2 10.5 Tf 54 322 Td 0.2 0.3 0.4 rg (2.2 Desde un Enlace Web o Red Social) Tj ET
+BT /F1 9.5 Tf 54 308 Td 0.15 0.15 0.15 rg (Cuando el sitio este publicado en internet o al presionar el enlace colocado en la biografia) Tj ET
+BT /F1 9.5 Tf 54 294.5 Td 0.15 0.15 0.15 rg (del Instagram de la panaderia \(@panerasca\), simplemente tocas el enlace y la pagina se abrira) Tj ET
+BT /F1 9.5 Tf 54 281 Td 0.15 0.15 0.15 rg (automaticamente en tu navegador movil.) Tj ET
+BT /F2 12 Tf 54 257.5 Td 0.1 0.15 0.25 rg (3. Estructura y Menu de Navegacion) Tj ET
+BT /F1 9.5 Tf 54 241.5 Td 0.15 0.15 0.15 rg (En la parte superior de cada pagina encontraras la barra de navegacion fija con el logo de) Tj ET
+BT /F1 9.5 Tf 54 228 Td 0.15 0.15 0.15 rg (Panera's y los 5 botones principales:) Tj ET
+BT /F1 9 Tf 54 210.5 Td 0.2 0.2 0.2 rg (• INICIO: Te lleva a la portada con el mensaje de bienvenida y el carrusel de productos) Tj ET
+BT /F1 9 Tf 54 197.5 Td 0.2 0.2 0.2 rg (destacados.) Tj ET
+BT /F1 9 Tf 54 180.5 Td 0.2 0.2 0.2 rg (• PRODUCTOS: Abre la vitrina completa con las 4 categorias y los 41 panes y dulces) Tj ET
+BT /F1 9 Tf 54 167.5 Td 0.2 0.2 0.2 rg (disponibles.) Tj ET
+BT /F1 9 Tf 54 150.5 Td 0.2 0.2 0.2 rg (• SERVICIOS: Muestra los servicios de venta al mayor para cafeterias, banquetes y encargos) Tj ET
+BT /F1 9 Tf 54 137.5 Td 0.2 0.2 0.2 rg (especiales.) Tj ET
+BT /F1 9 Tf 54 120.5 Td 0.2 0.2 0.2 rg (• QUIENES SOMOS: Cuenta la historia, mision, frescura y valores artesanales de la empresa.) Tj ET
+BT /F1 9 Tf 54 103.5 Td 0.2 0.2 0.2 rg (• UBICACION: Muestra la direccion fisica en Barquisimeto, telefonos, redes y formulario para) Tj ET
+BT /F1 9 Tf 54 90.5 Td 0.2 0.2 0.2 rg (dejar un mensaje.) Tj ET
+0.85 0.85 0.85 RG 0.5 w 54 42 m 558 42 l S
+BT /F1 8 Tf 498 32 Td 0.5 0.5 0.5 rg (Pagina 1 de 2) Tj ET
+BT /F1 8 Tf 54 32 Td 0.5 0.5 0.5 rg (UPTAEB - Trayecto I - Panera's C.A.) Tj ET
+
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 8 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+8 0 obj
+<< /Length 5307 >>
+stream
+BT /F1 8 Tf 54 750 Td 0.5 0.5 0.5 rg (MANUAL DE USUARIO - PANERA'S C.A.) Tj ET
+0.85 0.85 0.85 RG 0.5 w 54 744 m 558 744 l S
+BT /F2 10.5 Tf 54 726 Td 0.2 0.3 0.4 rg (3.1 Como Usar el Menu en Telefonos Celulares) Tj ET
+BT /F1 9.5 Tf 54 712 Td 0.15 0.15 0.15 rg (En pantallas de celulares, los enlaces se recogen de forma inteligente para no estorbar la) Tj ET
+BT /F1 9.5 Tf 54 698.5 Td 0.15 0.15 0.15 rg (lectura. En la esquina superior derecha veras un icono con tres lineas horizontales \(icono de) Tj ET
+BT /F1 9.5 Tf 54 685 Td 0.15 0.15 0.15 rg (hamburguesa\). Al tocarlo, se abrira un menu lateral claro y ordenado. Para cerrarlo, basta con) Tj ET
+BT /F1 9.5 Tf 54 671.5 Td 0.15 0.15 0.15 rg (volver a tocar el icono o pulsar cualquier area oscura de la pantalla.) Tj ET
+BT /F2 12 Tf 54 648 Td 0.1 0.15 0.25 rg (4. Exploracion del Catalogo de Productos) Tj ET
+BT /F1 9.5 Tf 54 632 Td 0.15 0.15 0.15 rg (Al ingresar a la seccion de PRODUCTOS encontraras cuatro vitrinas organizadas:) Tj ET
+BT /F1 9 Tf 54 614.5 Td 0.2 0.2 0.2 rg (• Panes Dulces \(6 productos\): Pan de frutas confitadas, pan de queso con guayaba, tradicional) Tj ET
+BT /F1 9 Tf 54 601.5 Td 0.2 0.2 0.2 rg (pan de tunja, pan pinita, panecillos azucarados y pan trenzado glaseado.) Tj ET
+BT /F1 9 Tf 54 584.5 Td 0.2 0.2 0.2 rg (• Panes Salados \(19 productos\): Pan canilla crujiente, pan frances, pan de queso dorado, pan) Tj ET
+BT /F1 9 Tf 54 571.5 Td 0.2 0.2 0.2 rg (de pizza con oregano, baguettes rusticas, enrollados de jamon y queso, pan campesino, pan de) Tj ET
+BT /F1 9 Tf 54 558.5 Td 0.2 0.2 0.2 rg (sandwich tajado y con ajonjoli, entre otros.) Tj ET
+BT /F1 9 Tf 54 541.5 Td 0.2 0.2 0.2 rg (• Tortas \(2 productos\): Exquisita torta marmoleada veteada con chocolate y torta humeda) Tj ET
+BT /F1 9 Tf 54 528.5 Td 0.2 0.2 0.2 rg (especial de chocolate.) Tj ET
+BT /F1 9 Tf 54 511.5 Td 0.2 0.2 0.2 rg (• Pasteleria \(14 productos\): Donas con cobertura de chocolate, donitas azucaradas, muffins,) Tj ET
+BT /F1 9 Tf 54 498.5 Td 0.2 0.2 0.2 rg (galletas polvorosas con granillas, napolitanos de chocolate, pavitas rellenas de crema) Tj ET
+BT /F1 9 Tf 54 485.5 Td 0.2 0.2 0.2 rg (pastelera, palmeras de hojaldre y pastelitos de guayaba.) Tj ET
+BT /F2 10.5 Tf 54 464.5 Td 0.2 0.3 0.4 rg (4.1 Movimiento y Pausa de los Carruseles) Tj ET
+BT /F1 9.5 Tf 54 450.5 Td 0.15 0.15 0.15 rg (Para hacer la experiencia visual dinamica, los productos se deslizan suavemente de un lado a) Tj ET
+BT /F1 9.5 Tf 54 437 Td 0.15 0.15 0.15 rg (otro a una velocidad constante.) Tj ET
+BT /F1 9.5 Tf 54 419.5 Td 0.15 0.15 0.15 rg (Consejo de navegacion: Si deseas leer con detenimiento la descripcion de un pan o ver la imagen) Tj ET
+BT /F1 9.5 Tf 54 406 Td 0.15 0.15 0.15 rg (en detalle, solo coloca el cursor del mouse sobre la tarjeta del producto \(o manten el dedo) Tj ET
+BT /F1 9.5 Tf 54 392.5 Td 0.15 0.15 0.15 rg (presionado en la pantalla del celular\). El carrusel se detendra de inmediato. Cuando retires el) Tj ET
+BT /F1 9.5 Tf 54 379 Td 0.15 0.15 0.15 rg (cursor, continuara su marcha.) Tj ET
+BT /F2 12 Tf 54 355.5 Td 0.1 0.15 0.25 rg (5. Como Realizar Pedidos y Contactar a la Panaderia) Tj ET
+BT /F1 9.5 Tf 54 339.5 Td 0.15 0.15 0.15 rg (La pagina web ofrece diferentes vias directas para comunicarte con los encargados:) Tj ET
+BT /F1 9 Tf 54 322 Td 0.2 0.2 0.2 rg (• Boton Directo de WhatsApp: Tanto en el pie de pagina como en la seccion de Ubicacion) Tj ET
+BT /F1 9 Tf 54 309 Td 0.2 0.2 0.2 rg (encontraras el enlace directo al numero +58 422-8507289. Al presionarlo se abrira directamente) Tj ET
+BT /F1 9 Tf 54 296 Td 0.2 0.2 0.2 rg (la aplicacion de WhatsApp en tu telefono con el chat listo para preguntar disponibilidad o) Tj ET
+BT /F1 9 Tf 54 283 Td 0.2 0.2 0.2 rg (hacer tu encargo.) Tj ET
+BT /F1 9 Tf 54 266 Td 0.2 0.2 0.2 rg (• Canal de Instagram: Enlace a la cuenta oficial @panerasca donde publicamos las promociones) Tj ET
+BT /F1 9 Tf 54 253 Td 0.2 0.2 0.2 rg (y los panes saliendo del horno en vivo.) Tj ET
+BT /F1 9 Tf 54 236 Td 0.2 0.2 0.2 rg (• Formulario de Mensaje: En la pagina de Contacto dispones de campos para colocar tu Nombre,) Tj ET
+BT /F1 9 Tf 54 223 Td 0.2 0.2 0.2 rg (Correo Electronico, Telefono, Asunto y Mensaje.) Tj ET
+BT /F2 12 Tf 54 200 Td 0.1 0.15 0.25 rg (6. Preguntas Frecuentes \(FAQ\)) Tj ET
+BT /F1 9 Tf 54 184 Td 0.2 0.2 0.2 rg (• ¿La pagina necesita conexion a internet para funcionar en local?: No. Cuando se abre en la) Tj ET
+BT /F1 9 Tf 54 171 Td 0.2 0.2 0.2 rg (computadora con WAMP funciona de manera 100% offline.) Tj ET
+BT /F1 9 Tf 54 154 Td 0.2 0.2 0.2 rg (• ¿Por que el carrusel se mueve solo?: Esta programado con animaciones automaticas continuas) Tj ET
+BT /F1 9 Tf 54 141 Td 0.2 0.2 0.2 rg (para que puedas ver toda la vitrina sin necesidad de deslizar barras molestas.) Tj ET
+BT /F1 9 Tf 54 124 Td 0.2 0.2 0.2 rg (• ¿Donde puedo regresar si me pierdo en alguna pagina?: En cualquier momento puedes hacer) Tj ET
+BT /F1 9 Tf 54 111 Td 0.2 0.2 0.2 rg (clic sobre el logo circular de Panera's en la esquina superior izquierda y volveras a la pagina) Tj ET
+BT /F1 9 Tf 54 98 Td 0.2 0.2 0.2 rg (de Inicio.) Tj ET
+0.85 0.85 0.85 RG 0.5 w 54 42 m 558 42 l S
+BT /F1 8 Tf 498 32 Td 0.5 0.5 0.5 rg (Pagina 2 de 2) Tj ET
+BT /F1 8 Tf 54 32 Td 0.5 0.5 0.5 rg (UPTAEB - Trayecto I - Panera's C.A.) Tj ET
+
 endstream
 endobj
 xref
-0 5
+0 9
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000115 00000 n 
-0000000305 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000456 00000 n 
+0000005113 00000 n 
+0000005249 00000 n 
 trailer
-<<
-  /Size 5
-  /Root 1 0 R
->>
+<< /Size 9 /Root 1 0 R >>
 startxref
-480
+10608
 %%EOF
