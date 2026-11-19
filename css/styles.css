@@ -49,7 +49,11 @@ p {
   margin-bottom: 0.5rem;
 }
 
-h1, h2, h3, h4, h5 {
+h1,
+h2,
+h3,
+h4,
+h5 {
   font-family: var(--fuente-titulo);
   color: var(--color-texto);
   line-height: 1.25;
@@ -122,6 +126,7 @@ section {
 .header__toggle,
 .nav__overlay {
   display: none;
+  color: #cf9f67;
 }
 
 .nav__list {
