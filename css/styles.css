@@ -217,3 +217,24 @@ section {
   justify-content: center;
   flex-wrap: wrap;
 }
+
+/* Banner CTA */
+.cta-banner {
+  text-align: center;
+}
+
+.cta-banner__container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.cta-banner__title {
+  font-size: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.cta-banner__text {
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+}
