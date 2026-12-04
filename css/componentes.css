@@ -37,13 +37,33 @@
 }
 
 @keyframes heroSlide {
-  0%,  14% { transform: translateX(0); }
-  17%, 31% { transform: translateX(-14.3%); }
-  34%, 48% { transform: translateX(-28.6%); }
-  51%, 65% { transform: translateX(-42.9%); }
-  68%, 82% { transform: translateX(-57.1%); }
-  85%, 98% { transform: translateX(-71.4%); }
-  100%     { transform: translateX(-85.7%); }
+  0%,
+  14% {
+    transform: translateX(0);
+  }
+  17%,
+  31% {
+    transform: translateX(-14.3%);
+  }
+  34%,
+  48% {
+    transform: translateX(-28.6%);
+  }
+  51%,
+  65% {
+    transform: translateX(-42.9%);
+  }
+  68%,
+  82% {
+    transform: translateX(-57.1%);
+  }
+  85%,
+  98% {
+    transform: translateX(-71.4%);
+  }
+  100% {
+    transform: translateX(-85.7%);
+  }
 }
 
 /* Carrusel de productos */
@@ -101,8 +121,12 @@
 }
 
 @keyframes carruselGlide {
-  0%   { transform: translateX(0); }
-  100% { transform: translateX(-55%); }
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-55%);
+  }
 }
 
 /* Tarjetas de producto */
@@ -187,10 +211,20 @@
 }
 
 .nosotros__illustration {
+  display: block;
   max-height: 280px;
   margin: 0 auto;
+  animation: girar 12s linear infinite;
 }
 
+@keyframes girar {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
 /* Informacion de contacto */
 .info-item {
   display: flex;
